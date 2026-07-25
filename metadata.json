@@ -1,0 +1,6 @@
+{
+  "name": "Sentinel-X AI Tracker",
+  "description": "Showcase platform for real Python, YOLOv8, and OpenCV object detection and tracking results with dual synchronized comparison video players and editable project metadata.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
